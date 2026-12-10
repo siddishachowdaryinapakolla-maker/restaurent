@@ -1,0 +1,213 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8f0;
+}
+
+header {
+    background-color: #54251a;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+}
+
+nav a:hover {
+    color: #ffbd59;
+}
+
+.about {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 50px;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h2 {
+    color: #9b3926;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.about-image {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #b94b32;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.heading {
+    text-align: center;
+    color: #8b3020;
+    margin: 20px;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 30px;
+}
+
+.box {
+    background-color: #f5d6bd;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.box h3 {
+    color: #803323;
+    margin-bottom: 12px;
+}
+
+footer {
+    background-color: #54251a;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+@media (max-width: 600px) {
+    header, .about {
+        flex-direction: column;
+    }
+
+    nav {
+        margin-top: 15px;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+}
+
+.menu-intro {
+    text-align: center;
+    margin: 15px;
+    color: #754331;
+}
+
+.menu {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 30px;
+}
+
+.food {
+    background-color: #f5d6bd;
+    padding: 15px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+.food img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.food h3 {
+    color: #803323;
+    margin: 12px;
+}
+
+.food p {
+    margin: 10px;
+}
+
+.food h4 {
+    color: #b94b32;
+    font-size: 20px;
+}
+
+.food:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+@media (max-width: 600px) {
+    .menu {
+        grid-template-columns: 1fr;
+    }
+}
+
+.booking {
+    width: 450px;
+    max-width: 90%;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #f5d6bd;
+    border-radius: 12px;
+}
+
+.booking label {
+    display: block;
+    margin-top: 12px;
+    color: #54251a;
+}
+
+.booking input,
+.booking select,
+.booking textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border: 1px solid #c58b70;
+    border-radius: 5px;
+}
+
+.booking button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: #9b3926;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.booking button:hover {
+    background-color: #54251a;
+}
+
+.booking textarea {
+    height: 80px;
+}
+
